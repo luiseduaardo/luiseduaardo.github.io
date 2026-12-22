@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Luís Eduardo Cavalcante Santos, Ciência da Computação</title>
+  <meta name="description" content="Estudante de Ciência da Computação na UFPE. Pesquisa em inteligência artificial aplicada à cibersegurança e monitoria no Centro de Informática.">
+  <meta property="og:title" content="Luís Eduardo Cavalcante Santos">
+  <meta property="og:description" content="Estudante de Ciência da Computação na UFPE. Pesquisa em inteligência artificial aplicada à cibersegurança.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='11' fill='%23ff4d17'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..600&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <div class="pagina">
+    <aside class="lateral">
+      <nav class="indice" aria-label="Seções">
+        <a href="#inicio">Luís Eduardo</a>
+        <a href="#pesquisa">Pesquisa</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#ensino">Ensino</a>
+        <a href="#honras">Honras</a>
+        <a href="#formacao">Formação</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#contato">Contato</a>
+        <span class="marca" aria-hidden="true"></span>
+      </nav>
+      <div class="atalhos">
+        <a href="assets/curriculo-luis-eduardo.pdf">Currículo em PDF</a>
+        <a href="https://github.com/luiseduaardo">GitHub</a>
+        <a href="https://linkedin.com/in/luiseduaardo">LinkedIn</a>
+      </div>
+    </aside>
+
+    <main id="conteudo">
+      <section id="inicio" class="abertura">
+        <h1>Luís Eduardo <br>Cavalcante Santos</h1>
+        <p class="frase">Estudante de Ciência da Computação na UFPE, no Recife. Pesquisador em inteligência artificial aplicada à cibersegurança e monitor no Centro de Informática.</p>
+      </section>
+
+      <section id="pesquisa">
+        <h2 data-entra>Pesquisa em IA e cibersegurança</h2>
+        <div class="pesquisas">
+          <article class="principal">
+            <h3 data-entra>Tempest Security Intelligence</h3>
+            <p class="quando" data-entra>Bolsista ITI-A do CNPq, desde julho de 2026</p>
+            <p class="frase" data-entra>Aplicação de aprendizado de máquina na identificação, análise e mitigação de ameaças à segurança da informação.</p>
+            <p data-entra>Inclui revisão da literatura científica e colaboração em provas de conceito para melhorar a detecção de intrusões e vulnerabilidades.</p>
+          </article>
+          <article>
+            <h3 data-entra>Iniciação científica no ensino médio</h3>
+            <p class="quando" data-entra>Bolsista do CNPq em parceria com a UFPE, de outubro de 2022 a setembro de 2023</p>
+            <p data-entra>Desenvolvimento de um jogo para crianças em idade escolar, voltado à melhoria de hábitos de vida e de alimentação.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="projetos">
+        <h2 data-entra>Projetos</h2>
+        <ul class="projetos">
+          <li data-entra>
+            <h3>PneuModel</h3>
+            <div>
+              <p>Classificação de radiografias de tórax para identificar pneumonia, com transfer learning sobre a EfficientNetB0 e Grad-CAM para visualizar o que orienta cada previsão. ROC AUC de 0,990 na avaliação do Kaggle.</p>
+              <p class="quando">Python, TensorFlow e Keras</p>
+            </div>
+            <p class="links">
+              <a href="https://github.com/luiseduaardo/PneuModel" aria-label="Código do projeto PneuModel">Código</a>
+            </p>
+          </li>
+          <li data-entra>
+            <h3>Previsão de demanda</h3>
+            <div>
+              <p>Estimativa da demanda semanal de cada produto em um desafio proposto pela Praso, plataforma de compras para restaurantes. No teste, o modelo final errou cerca de 21% menos que o de referência.</p>
+              <p class="quando">Python, Scikit-learn, Optuna e SHAP</p>
+            </div>
+            <p class="links">
+              <a href="https://github.com/luiseduaardo/Predicao-Demanda" aria-label="Código do projeto Previsão de demanda">Código</a>
+            </p>
+          </li>
+          <li data-entra>
+            <h3>Detecção de fraudes</h3>
+            <div>
+              <p>Comparação de Random Forest e XGBoost com Naive Bayes e árvore de decisão em 10 mil transações simuladas de cartão de crédito, com classes desbalanceadas.</p>
+              <p class="quando">R</p>
+            </div>
+            <p class="links">
+              <a href="https://github.com/luiseduaardo/credit-card-fraud-detection" aria-label="Código do projeto Detecção de fraudes">Código</a>
+            </p>
+          </li>
+          <li data-entra>
+            <h3>NeuroPrev</h3>
+            <div>
+              <p>Triagem de risco de AVC a partir de dados clínicos, com um modelo ajustado para priorizar a sensibilidade e um aplicativo para consulta.</p>
+              <p class="quando">Python, XGBoost e Streamlit, com atuação no aplicativo e no treinamento dos modelos</p>
+            </div>
+            <p class="links">
+              <a href="https://github.com/luiseduaardo/NeuroPrev" aria-label="Código do projeto NeuroPrev">Código</a>
+            </p>
+          </li>
+          <li data-entra>
+            <h3>AId Curriculum</h3>
+            <div>
+              <p>Aplicação web que usa inteligência artificial para montar currículos e avaliar a adequação de cada um à vaga desejada.</p>
+              <p class="quando">TypeScript, React e Vite</p>
+            </div>
+            <p class="links">
+              <a href="https://github.com/luiseduaardo/AId-Curriculum" aria-label="Código do projeto AId Curriculum">Código</a>
+              <a href="https://aid-curriculum-lime.vercel.app" aria-label="Site do projeto AId Curriculum">Site</a>
+            </p>
+          </li>
+          <li data-entra>
+            <h3>Integração de dados do PNI</h3>
+            <div>
+              <p>Integração das doses aplicadas pelo Programa Nacional de Imunizações em um data warehouse, a partir dos dados do DataSUS.</p>
+              <p class="quando">Python, PostgreSQL e dbt</p>
+            </div>
+            <p class="links">
+              <a href="https://github.com/luiseduaardo/pni-integracao-de-dados" aria-label="Código do projeto Integração de dados do PNI">Código</a>
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section id="ensino">
+        <h2 data-entra>Ensino</h2>
+        <!-- Cada bloco ocupa os meses que durou: a coluna 1 é set/2025 e a 16 é dez/2026.
+             Para atualizar, mude --de e --ate do bloco e o --meses do conjunto. -->
+        <div class="tempo" style="--meses: 16">
+          <p class="frase" data-entra>Atuação contínua desde setembro de 2025, em três disciplinas.</p>
+          <article style="--de: 1; --ate: 5" data-entra>
+            <div class="barra"><h3>Introdução à Programação</h3></div>
+            <p class="quando">Setembro de 2025 a janeiro de 2026</p>
+            <p>Orientação de alunos do primeiro período em lógica de programação, com elaboração e correção de listas de exercícios.</p>
+          </article>
+          <article style="--de: 1; --ate: 11" data-entra>
+            <div class="barra"><h3>Matemática Discreta</h3></div>
+            <p class="quando">Setembro de 2025 a julho de 2026</p>
+            <p>Acompanhamento dos estudantes na estruturação de provas matemáticas e no raciocínio lógico.</p>
+          </article>
+          <article class="atual" style="--de: 12; --ate: 16" data-entra>
+            <div class="barra"><h3>Banco de Dados</h3></div>
+            <p class="quando">Desde agosto de 2026</p>
+            <p>Orientação dos projetos práticos da disciplina, da modelagem e das consultas em PL/SQL e MongoDB à integração em data warehouses e lakehouses.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="honras">
+        <h2 data-entra>Honras acadêmicas</h2>
+        <div class="grupo">
+          <h3 data-entra>Na universidade</h3>
+          <ul class="honras">
+            <li data-entra><strong>Menção honrosa</strong><span>Competição Elon Lages Lima de Matemática, da Sociedade Brasileira de Matemática</span><time>2026</time></li>
+            <li data-entra><strong>9º lugar nacional</strong><span>Prêmio CAPES Talento Universitário, do Ministério da Educação</span><time>2025</time></li>
+          </ul>
+        </div>
+        <div class="grupo">
+          <h3 data-entra>No Colégio Militar</h3>
+          <ul class="honras">
+            <li data-entra><strong>Ouro</strong><span>Olimpíada Brasileira de Física das Escolas Públicas</span><time>2024</time></li>
+            <li data-entra><strong>Ouro</strong><span>Olimpíada Internacional Matemática sem Fronteiras</span><time>2022</time></li>
+            <li data-entra><strong>Ouro</strong><span>Olimpíada Brasileira de Raciocínio Lógico</span><time>2022</time></li>
+            <li data-entra><strong>Prata</strong><span>Canguru de Matemática</span><time>2024</time></li>
+            <li data-entra><strong>Menção honrosa</strong><span>Olimpíada Brasileira de Matemática das Escolas Públicas</span><time>2024</time></li>
+            <li data-entra><strong>Representante oficial</strong><span>XL Ivy League Model United Nations Conference, na University of Pennsylvania, Filadélfia</span><time>2024</time></li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="formacao">
+        <h2 data-entra>Formação</h2>
+        <ul class="escolas">
+          <li data-entra>
+            <p class="quando">Maio de 2025 a junho de 2029 (previsto)</p>
+            <div>
+              <h3>Universidade Federal de Pernambuco</h3>
+              <p>Bacharelado em Ciência da Computação, com CR 9,5267</p>
+            </div>
+          </li>
+          <li data-entra>
+            <p class="quando">Fevereiro de 2018 a dezembro de 2024</p>
+            <div>
+              <h3>Colégio Militar do Recife</h3>
+              <p>Ensino fundamental e médio, com média de 9,45</p>
+            </div>
+          </li>
+        </ul>
+      </section>
+
+      <section id="habilidades">
+        <h2 data-entra>Habilidades</h2>
+        <div class="tecnicas">
+          <div data-entra>
+            <h3>Dados e aprendizado de máquina</h3>
+            <ul>
+              <li>Python</li>
+              <li>Pandas</li>
+              <li>Scikit-learn</li>
+              <li>TensorFlow e Keras</li>
+              <li>Aprendizado de máquina</li>
+              <li>Estatística</li>
+            </ul>
+          </div>
+          <div data-entra>
+            <h3>Programação e engenharia</h3>
+            <ul>
+              <li>C++</li>
+              <li>Estruturas de dados</li>
+              <li>Algoritmos</li>
+              <li>Engenharia de software</li>
+              <li>Metodologias ágeis</li>
+            </ul>
+          </div>
+        </div>
+        <ul class="idiomas" aria-label="Idiomas">
+          <li data-entra><span class="ola" aria-hidden="true">Olá</span>Português, nativo</li>
+          <li data-entra><span class="ola" lang="en" aria-hidden="true">Hello</span>Inglês, C1</li>
+          <li data-entra><span class="ola" lang="zh-Hans" aria-hidden="true">你好</span>Mandarim, HSK&nbsp;2</li>
+        </ul>
+      </section>
+
+      <section id="contato" class="contato">
+        <h2>Contato</h2>
+        <a class="email" href="mailto:lecs2@cin.ufpe.br">lecs2@cin.ufpe.br</a>
+        <button type="button" class="copiar" data-email="lecs2@cin.ufpe.br" aria-live="polite">Copiar e-mail</button>
+        <footer>
+          <p>Luís Eduardo Cavalcante Santos</p>
+          <p>Recife, Pernambuco</p>
+          <ul>
+            <li><a href="https://github.com/luiseduaardo">GitHub</a></li>
+            <li><a href="https://linkedin.com/in/luiseduaardo">LinkedIn</a></li>
+            <li><a href="assets/curriculo-luis-eduardo.pdf">Currículo em PDF</a></li>
+          </ul>
+        </footer>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
