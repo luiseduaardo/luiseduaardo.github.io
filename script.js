@@ -1,5 +1,47 @@
 const semMovimento = matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+/* Linha do tempo: o topo é sempre o mês atual. */
+{
+  const tempo = document.querySelector('.tempo');
+  const [ano, mes] = tempo.dataset.desde.split('-').map(Number);
+  const hoje = new Date();
+  tempo.style.setProperty('--meses', (hoje.getFullYear() - ano) * 12 + hoje.getMonth() + 2 - mes);
+}
+
+/* Troca de idioma: a outra página abre no mesmo trecho e com o mesmo fundo.
+   A animação é feita no CSS, com view transitions; sem suporte, vira um link comum. */
+{
+  const CHAVE = 'troca-de-idioma';
+  const secoes = [...document.querySelectorAll('main > section')];
+  const linha = () => innerHeight * 0.25;
+
+  const trecho = JSON.parse(sessionStorage.getItem(CHAVE));
+  if (trecho) {
+    sessionStorage.removeItem(CHAVE);
+    const { top, height } = secoes[trecho.secao].getBoundingClientRect();
+    scrollTo({ top: scrollY + top + trecho.avanco * height - linha(), behavior: 'instant' });
+    if (trecho.escuro) {
+      document.body.classList.add('sem-transicao', 'escuro');
+      setTimeout(() => document.body.classList.remove('sem-transicao'), 100);
+    }
+  }
+
+  const pino = document.querySelector('.pino').getBoundingClientRect();
+  document.documentElement.style.setProperty('--x', `${pino.left + pino.width / 2}px`);
+  document.documentElement.style.setProperty('--y', `${pino.top + pino.height / 2}px`);
+
+  document.querySelector('.chave').addEventListener('click', (evento) => {
+    if (evento.ctrlKey || evento.metaKey || evento.shiftKey || scrollY < 8) return;
+    const secao = secoes.findLastIndex((s) => s.getBoundingClientRect().top <= linha());
+    const { top, height } = secoes[secao].getBoundingClientRect();
+    sessionStorage.setItem(CHAVE, JSON.stringify({
+      secao,
+      avanco: (linha() - top) / height,
+      escuro: document.body.classList.contains('escuro'),
+    }));
+  });
+}
+
 /* Índice lateral: o ponto acompanha a seção em leitura. */
 {
   const indice = document.querySelector('.indice');
@@ -41,7 +83,7 @@ const semMovimento = matchMedia('(prefers-reduced-motion: reduce)').matches;
   // O fundo escurece quando o contato chega ao meio da tela.
   new IntersectionObserver(([{ isIntersecting }]) => {
     document.body.classList.toggle('escuro', isIntersecting);
-  }, { rootMargin: '-50% 0px -50% 0px' }).observe(document.querySelector('#contato'));
+  }, { rootMargin: '-50% 0px -50% 0px' }).observe(document.querySelector('.contato'));
 
   addEventListener('resize', posicionar);
   document.fonts?.ready.then(posicionar);
@@ -72,9 +114,9 @@ if (!semMovimento) {
   botao.addEventListener('click', async () => {
     try {
       await navigator.clipboard.writeText(botao.dataset.email);
-      botao.textContent = 'E-mail copiado';
+      botao.textContent = botao.dataset.copiado;
     } catch {
-      botao.textContent = 'Não foi possível copiar';
+      botao.textContent = botao.dataset.falha;
     }
     setTimeout(() => { botao.textContent = texto; }, 2000);
   });
